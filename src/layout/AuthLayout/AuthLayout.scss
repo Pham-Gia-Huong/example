@@ -1,0 +1,11 @@
+.auth-layout {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $background-color;
+  .auth-wrapper {
+    max-width: 400px;
+    width: 100%;
+  }
+}

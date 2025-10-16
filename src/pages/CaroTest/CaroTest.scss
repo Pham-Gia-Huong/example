@@ -1,0 +1,51 @@
+.caro-test {
+  margin: 0 auto;
+  height: 100vh;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  .board {
+    // layout
+    display: grid;
+    max-width: 300px;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    margin: 0 auto;
+    width: 100%;
+    // border: 2px solid hsl(0, 0%, 85%);
+    border-left: 2px solid hsl(0, 0%, 85%);
+    border-top: 2px solid hsl(0, 0%, 85%);
+
+    &-item {
+      // layout
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 1;
+
+      // appearance
+      background: hsl(0, 0%, 100%);
+      border-right: 2px solid hsl(0, 0%, 85%);
+      border-bottom: 2px solid hsl(0, 0%, 85%);
+
+      // typography
+      font-size: 26px;
+      font-weight: bold;
+      &.x {
+        color: red;
+      }
+
+      &.o {
+        color: blue;
+      }
+
+      &:hover {
+        background: hsl(0, 10%, 90%);
+      }
+
+     
+    }
+  }
+}

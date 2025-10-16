@@ -1,0 +1,21 @@
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+
+  input {
+    padding: $spacing-xs $spacing-sm;
+    border-radius: $border-radius-md;
+    border: 1px solid;
+    transition: all 0.3s ease;
+
+    &:hover {
+      border-color: lighten($primary-color, 20%);
+    }
+
+    &:focus {
+      border-color: $primary-color;
+      outline: none;
+    }
+  }
+}

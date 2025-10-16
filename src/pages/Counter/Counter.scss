@@ -1,0 +1,31 @@
+.counter {
+  button {
+    // layout
+    padding: 5px 10px;
+
+    // appearance
+    background: hsl(39, 100%, 50%);
+    color: hsl(39, 30%, 20%);
+    border: none;
+    border-radius: 8px;
+
+    // typography
+    font-size: 16px;
+    font-weight: bold;
+
+    // interaction
+    cursor: pointer;
+    transition: all 0.3s;
+
+    &:hover:not(:disabled) {
+      background: hsl(39, 110%, 40%);
+    }
+
+    &:disabled {
+      background: hsl(39, 50%, 30%);
+      cursor: not-allowed;
+      color: hsl(39, 30%, 20%);
+      // opacity: 0.6;
+    }
+  }
+}

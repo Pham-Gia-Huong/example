@@ -1,0 +1,14 @@
+@mixin button-styles($bg-color,$text-color) {
+    background-color: $bg-color;
+    color: $text-color;
+    padding: $spacing-sm $spacing-md;
+    border-radius: $border-radius-md;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-color: $bg-color;
+    
+    &:hover {
+        background-color: darken($bg-color, 10%);
+    }
+}

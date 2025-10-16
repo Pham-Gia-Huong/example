@@ -1,0 +1,16 @@
+.text-base {
+  font-size: $font-size-base;
+  font-weight: normal;
+  line-height: 1.5;
+}
+
+.text-lg {
+  font-size: $font-size-lg;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.text-base-secondary {
+  @extend .text-base;
+  color: $text-color-secondary;
+}

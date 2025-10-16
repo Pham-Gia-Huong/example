@@ -1,0 +1,215 @@
+.phone-book {
+  // Container
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+
+  h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 32px;
+    color: hsl(220, 20%, 20%);
+    text-align: center;
+  }
+
+  // ============ FORM SECTION ============
+  .form-section {
+    background: hsl(0, 0%, 100%);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 32px;
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: hsl(221, 20%, 30%);
+    }
+
+    .contact-form {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+
+      .form-group {
+        flex: 1;
+        min-width: 200px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        label {
+          font-size: 14px;
+          font-weight: 500;
+          color: hsl(220, 20%, 40%);
+        }
+
+        input {
+          // Layout
+          padding: 10px 12px;
+          
+          // Appearance
+          border: 2px solid hsl(220, 20%, 85%);
+          border-radius: 8px;
+          background: hsl(0, 0%, 100%);
+          
+          // Typography
+          font-size: 16px;
+          color: hsl(220, 20%, 20%);
+          
+          // States
+          transition: all 0.2s;
+
+          &::placeholder {
+            color: hsl(220, 20%, 60%);
+          }
+
+          &:focus {
+            outline: none;
+            border-color: hsl(220, 90%, 60%);
+            box-shadow: 0 0 0 3px hsla(220, 90%, 60%, 0.1);
+          }
+        }
+      }
+
+      .btn-submit {
+        // Layout
+        align-self: flex-end;
+        padding: 10px 24px;
+        min-width: 150px;
+        
+        // Appearance
+        background: hsl(220, 90%, 60%);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        
+        // Typography
+        font-size: 16px;
+        font-weight: 600;
+        
+        // States
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover {
+          background: hsl(220, 90%, 55%);
+          transform: translateY(-1px);
+          box-shadow: 0 4px 12px hsla(220, 90%, 60%, 0.3);
+        }
+
+        &:active {
+          transform: translateY(0);
+          box-shadow: 0 2px 4px hsla(220, 90%, 60%, 0.2);
+        }
+      }
+    }
+  }
+
+  // ============ CONTACTS SECTION ============
+  .contacts-section {
+    background: hsl(0, 0%, 100%);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px hsla(0, 0%, 0%, 0.1);
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: hsl(220, 20%, 30%);
+    }
+
+    .no-contacts {
+      text-align: center;
+      padding: 40px 20px;
+      color: hsl(220, 20%, 50%);
+      font-size: 16px;
+    }
+
+    .contacts-table {
+      width: 100%;
+      border-collapse: collapse;
+
+      thead {
+        tr {
+          background: hsl(228, 20%, 95%);
+          
+          th {
+            // Layout
+            padding: 12px 16px;
+            text-align: left;
+            
+            // Typography
+            font-size: 14px;
+            font-weight: 600;
+            color: hsl(220, 20%, 40%);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            
+            &:first-child {
+              border-top-left-radius: 8px;
+            }
+
+            &:last-child {
+              border-top-right-radius: 8px;
+            }
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          border-bottom: 1px solid hsl(220, 20%, 90%);
+          transition: background 0.2s;
+
+          &:hover {
+            background: hsl(220, 20%, 98%);
+          }
+
+          &:last-child {
+            border-bottom: none;
+          }
+
+          td {
+            padding: 14px 16px;
+            font-size: 15px;
+            color: hsl(220, 20%, 30%);
+          }
+        }
+      }
+    }
+  }
+
+  // ============ RESPONSIVE ============
+  @media (max-width: 768px) {
+    padding: 16px;
+
+    .form-section {
+      .contact-form {
+        flex-direction: column;
+
+        .form-group {
+          min-width: 100%;
+        }
+
+        .btn-submit {
+          width: 100%;
+        }
+      }
+    }
+
+    .contacts-section {
+      .contacts-table {
+        font-size: 14px;
+
+        thead th,
+        tbody td {
+          padding: 10px 12px;
+        }
+      }
+    }
+  }
+}
+

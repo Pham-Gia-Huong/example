@@ -1,0 +1,30 @@
+
+$spacing-props: (
+  m: margin,
+  mt: margin-top,
+  mr: margin-right,
+  mb: margin-bottom,
+  ml: margin-left,
+  p: padding,
+  pt: padding-top,
+  pr: padding-right,
+  pb: padding-bottom,
+  pl: padding-left,
+);
+
+// general spacing
+@each $prefix, $property in $spacing-props {
+  @for $i from 0 through 10 {
+    .#{$prefix}-#{$i} { 
+      #{$property}: $spacing-base * $i;
+    }
+  }
+}
+
+// align
+$text-align: (left, center, right);
+@each $align in $text-align {
+  .text-#{$align} {
+    text-align: $align;
+  }
+}

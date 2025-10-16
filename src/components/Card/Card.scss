@@ -1,0 +1,8 @@
+.card {
+  background: white;
+  border: 1px solid darken(white, 10%);
+  border-radius: $border-radius-md;
+  &-container {
+    padding: $spacing-sm;
+  }
+}

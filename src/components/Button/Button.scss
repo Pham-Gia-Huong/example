@@ -1,0 +1,33 @@
+
+.button-wrapper {
+    display: flex;
+    align-items: center;
+    .icon-wrapper {
+        font-size: 30px;
+        color: orange;
+        margin-right: $spacing-xs;
+        display: inline-block;
+        max-height: 30px
+    }
+    .button {  
+        @include button-styles($primary-color, $text-color-light);
+        outline: none;
+        &-secondary {
+            @include button-styles($secondary-color, $text-color-dark);
+        }
+    
+        &-block {
+            width: 100%;
+        }
+
+        &-icon {
+            background: transparent;
+            padding: 0;
+            color: white;
+            border: none;
+            &:hover {
+                background: none;
+            }
+        }
+    }
+}
